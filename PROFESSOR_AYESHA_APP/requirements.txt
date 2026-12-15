@@ -1,0 +1,6 @@
+gradio
+google-genai
+faiss-cpu
+sentence-transformers
+numpy
+ddgs
