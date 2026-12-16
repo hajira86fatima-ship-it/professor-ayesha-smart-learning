@@ -1,6 +1,0 @@
-streamlit
-numpy
-faiss-cpu
-sentence-transformers
-google-genai
-ddgs
