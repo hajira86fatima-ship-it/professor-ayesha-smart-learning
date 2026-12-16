@@ -193,7 +193,7 @@ with gr.Blocks(
             gr.ChatInterface(
                 fn=student_chat,
                 additional_inputs=[subject],
-                type="messages",
+                
                 chatbot=gr.Chatbot(
                     height=430,
                     placeholder="Ask Professor Ayesha a question..."
