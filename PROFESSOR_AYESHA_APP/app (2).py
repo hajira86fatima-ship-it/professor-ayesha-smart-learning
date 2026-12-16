@@ -170,7 +170,7 @@ with gr.Blocks(
                 gr.Image(
                     value=image_path,
                     label="Meet Professor Ayesha",
-                                interactive=False
+                                
                 )
             gr.Markdown(
                 "**Hello! I'm Professor Ayesha.** "
