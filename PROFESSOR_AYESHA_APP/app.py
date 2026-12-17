@@ -10,7 +10,7 @@ from ddgs import DDGS
 
 # Configuration
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_NAME = "gemini-3.5-flash-lite"
+MODEL_NAME = "gemini-flash-lite"
 
 # Secure API key: configure GEMINI_API_KEY in hosting Secrets
 api_key = os.environ.get("GEMINI_API_KEY")
